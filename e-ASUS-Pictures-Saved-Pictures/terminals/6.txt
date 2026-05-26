@@ -1,0 +1,6 @@
+---
+pid: 13188
+cwd: |
+  E:\ASUS\Pictures\Saved Pictures
+---
+PS E:\ASUS\Pictures\Saved Pictures>     

@@ -1,0 +1,28 @@
+---
+pid: 9908
+cwd: |
+  E:\ASUS\Pictures\Saved Pictures
+---
+PS E:\ASUS\Pictures\Saved Pictures> quasar devquasar dev
+quasar : Le terme «quasar» n'est pas reconnu comme nom d'applet de 
+commande, fonction, fichier de script ou programme exécutable. 
+Vérifiez l'orthographe du nom, ou si un chemin d'accè de
+st correct et réessayez.
+Au caractère Ligne:1 : 1
+jectNotFound: (quasar:String) [], Co
+   mmandNotFoundException
+jectNotFound: (quasar:String) [], Co
+   mmandNotFoundException
+jectNotFound: (quasar:String) [], Co     oundException
+   mmandNotFoundException
+    + FullyQualifiedjectNotFound: (quasar:String) [], Co    
+   mmandNotFoundException
+    + FullyQualifiedjectNotFound: (quasar:String) [], Co
+   mmandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException      
+
+PS E:\ASUS\Pictures\Saved Pictures>     
+
+
+
+                quasar dev

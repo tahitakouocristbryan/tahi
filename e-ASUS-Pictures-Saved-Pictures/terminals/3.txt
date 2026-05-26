@@ -1,0 +1,6 @@
+---
+pid: 3120
+cwd: |
+  E:\ASUS\Pictures\Saved Pictures
+---
+PS E:\ASUS\Pictures\Saved Pictures>
